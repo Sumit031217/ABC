@@ -1,0 +1,42 @@
+{
+  "protocolName": "CAMERA1",
+  "separator": ",",
+  "fields": [
+    { "index": 0, "name": "DeviceId", "dataType": "String" },
+    { "index": 1, "name": "FixedType", "dataType": "Integer", "staticValue": "1" },
+    { "index": 2, "name": "R1", "dataType": "Integer", "staticValue": "0" },
+    { "index": 3, "name": "R2", "dataType": "Integer", "staticValue": "0" },
+    { "index": 4, "name": "R3", "dataType": "Integer", "staticValue": "0" },
+    { "index": 5, "name": "R4", "dataType": "Integer", "staticValue": "0" },
+    { "index": 6, "name": "R5", "dataType": "Integer", "staticValue": "0" },
+    { "index": 7, "name": "R6", "dataType": "Integer", "staticValue": "0" },
+    { "index": 8, "name": "R7", "dataType": "Integer", "staticValue": "0" },
+    { "index": 9, "name": "R8", "dataType": "Integer", "staticValue": "0" },
+    { "index": 10, "name": "R9", "dataType": "Integer", "staticValue": "0" },
+    { "index": 11, "name": "R10", "dataType": "Integer", "staticValue": "0" },
+    { "index": 12, "name": "R11", "dataType": "Integer", "staticValue": "0" },
+    { "index": 13, "name": "TargetType", "dataType": "Integer", "staticValue": "34" },
+    { "index": 14, "name": "R12", "dataType": "Integer", "staticValue": "0" },
+    { "index": 15, "name": "R13", "dataType": "Integer", "staticValue": "0" },
+    { "index": 16, "name": "R14", "dataType": "Integer", "staticValue": "0" },
+    { "index": 17, "name": "AnalyticName", "dataType": "String" },
+    { "index": 18, "name": "R15", "dataType": "Integer", "staticValue": "0" },
+    { "index": 19, "name": "R16", "dataType": "Integer", "staticValue": "0" },
+    { "index": 20, "name": "R17", "dataType": "Integer", "staticValue": "0" }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

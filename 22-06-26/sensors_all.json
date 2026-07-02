@@ -1,0 +1,35 @@
+[
+  {
+    "SensorId": "RADAR_MAIN",
+    "SensorType": "Radar",
+    "InnerRange": 50,
+    "OuterRange": 300,
+    "Azimuth": 0,
+    "FOV": 360,
+    "AlertCount": 5,
+    "PacketChoice": "RADAR",
+    "geometry": "Point(76.873683, 31.389447)"
+  },
+  {
+    "SensorId": "CAM_NORTH",
+    "SensorType": "CAMERA1",
+    "InnerRange": 0,
+    "OuterRange": 150,
+    "Azimuth": 0,
+    "FOV": 90,
+    "AlertCount": 5,
+    "PacketChoice": "CAMERA2",
+    "geometry": "Point(76.87388, 31.389458)"
+  },
+  {
+    "SensorId": "PIDS_Perimeter",
+    "SensorType": "PIDS1",
+    "InnerRange": 0,
+    "OuterRange": 15,
+    "Azimuth": 0,
+    "FOV": 0,
+    "AlertCount": 10,
+    "PacketChoice": "PIDS2",
+    "geometry": "Polygon((72.865 19.285, 72.873 19.285, 72.873 19.278, 72.865 19.278, 72.865 19.285))"
+  }
+]

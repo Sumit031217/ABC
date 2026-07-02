@@ -1,0 +1,28 @@
+{
+  "protocolName": "Radar",
+  "separator": ",",
+  "fields": [
+    { "index": 0, "name": "DeviceId", "dataType": "String" },
+    { "index": 1, "name": "DeviceType", "dataType": "Integer", "staticValue": "9" },
+    { "index": 2, "name": "DeviceLat", "dataType": "Float/Double" },
+    { "index": 3, "name": "DeviceLong", "dataType": "Float/Double" },
+    { "index": 4, "name": "DeviceHeight", "dataType": "Integer", "staticValue": "0" },
+    { "index": 5, "name": "DeviceBearing", "dataType": "Float/Double" },
+    { "index": 6, "name": "FOVStart", "dataType": "Float/Double" },
+    { "index": 7, "name": "FOVEnd", "dataType": "Float/Double" },
+    { "index": 8, "name": "TrackId", "dataType": "Integer" },
+    { "index": 9, "name": "TargetLat", "dataType": "Float/Double" },
+    { "index": 10, "name": "TargetLong", "dataType": "Float/Double" },
+    { "index": 11, "name": "TargetRange", "dataType": "Float/Double" },
+    { "index": 12, "name": "TargetBearing", "dataType": "Float/Double" },
+    { "index": 13, "name": "TargetType", "dataType": "Integer", "staticValue": "1" },
+    { "index": 14, "name": "Confidence", "dataType": "Integer" },
+    { "index": 15, "name": "Timestamp", "dataType": "Timestamp" },
+    { "index": 16, "name": "EventId", "dataType": "Integer", "staticValue": "0" },
+    { "index": 17, "name": "OtherInfo", "dataType": "String", "staticValue": "" },
+    { "index": 18, "name": "TargetSpeed", "dataType": "Float/Double", "staticValue": "0" },
+    { "index": 19, "name": "TargetElevation", "dataType": "Float/Double", "staticValue": "0" },
+    { "index": 20, "name": "TargetHeight", "dataType": "Float/Double", "staticValue": "0" }
+  ]
+}
+

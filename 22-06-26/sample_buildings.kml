@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Static_Environment_Assets</name>
+    <description>Static markers for buildings, trees, and towers.</description>
+
+    <Placemark>
+      <name>Comm_Tower_Alpha</name>
+      <description>Main communication relay tower.</description>
+      <Point>
+        <coordinates>72.8680,19.2830,0</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Guard_Shack_North</name>
+      <description>Security personnel outpost.</description>
+      <Point>
+        <coordinates>72.8700,19.2860,0</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Large_Banyan_Tree</name>
+      <description>Foliage obstruction near the western perimeter.</description>
+      <Point>
+        <coordinates>72.8660,19.2800,0</coordinates>
+      </Point>
+    </Placemark>
+    
+    <Placemark>
+      <name>Main_Generator_Building</name>
+      <description>Power supply building.</description>
+      <Point>
+        <coordinates>72.8720,19.2820,0</coordinates>
+      </Point>
+    </Placemark>
+
+  </Document>
+</kml>
