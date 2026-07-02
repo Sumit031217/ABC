@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Master_Simulation_Deployment</name>
+
+    <Placemark>
+      <name>PIDS_Sector_Alpha</name>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              72.865,19.285,0
+              72.873,19.285,0
+              72.873,19.278,0
+              72.865,19.278,0
+              72.865,19.285,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
+      <name>Main_Radar</name>
+      <description>
+        <![CDATA[
+        <B>SensorId</B> = RADAR_01<br>
+        <B>SensorType</B> = Radar<br>
+        <B>InnerRange</B> = 50<br>
+        <B>OuterRange</B> = 300<br>
+        <B>Azimuth</B> = 0<br>
+        <B>FOV</B> = 360
+        ]]>
+      </description>
+      <Point><coordinates>72.869,19.2815,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CAM_NORTH</name>
+      <description>
+        <![CDATA[
+        <B>SensorId</B> = CAM_01<br>
+        <B>SensorType</B> = Camera<br>
+        <B>InnerRange</B> = 0<br>
+        <B>OuterRange</B> = 150<br>
+        <B>Azimuth</B> = 0<br>
+        <B>FOV</B> = 90]]>
+      </description>
+      <Point><coordinates>72.869,19.285,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CAM_EAST</name>
+      <description>
+        <![CDATA[<B>SensorId</B> = CAM_02<br><B>SensorType</B> = Camera<br><B>InnerRange</B> = 0<br><B>OuterRange</B> = 150<br><B>Azimuth</B> = 90<br><B>FOV</B> = 90]]>
+      </description>
+      <Point><coordinates>72.873,19.2815,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CAM_SOUTH</name>
+      <description>
+        <![CDATA[<B>SensorId</B> = CAM_03<br><B>SensorType</B> = Camera<br><B>InnerRange</B> = 0<br><B>OuterRange</B> = 150<br><B>Azimuth</B> = 180<br><B>FOV</B> = 90]]>
+      </description>
+      <Point><coordinates>72.869,19.278,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CAM_WEST</name>
+      <description>
+        <![CDATA[<B>SensorId</B> = CAM_04<br><B>SensorType</B> = Camera<br><B>InnerRange</B> = 0<br><B>OuterRange</B> = 150<br><B>Azimuth</B> = 270<br><B>FOV</B> = 90]]>
+      </description>
+      <Point><coordinates>72.865,19.2815,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CAM_NE_CORNER</name>
+      <description>
+        <![CDATA[<B>SensorId</B> = CAM_05<br><B>SensorType</B> = Camera<br><B>InnerRange</B> = 0<br><B>OuterRange</B> = 150<br><B>Azimuth</B> = 45<br><B>FOV</B> = 90]]>
+      </description>
+      <Point><coordinates>72.873,19.285,0</coordinates></Point>
+    </Placemark>
+
+  </Document>
+</kml>

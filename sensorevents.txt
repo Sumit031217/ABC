@@ -1,0 +1,59 @@
+
+
+1. Camera
+
+Id	DeviceTypeId	Name
+20	1	Person
+21	1	Humans
+22	1	Tampering
+23	1	Intrusion Detection
+24	1	Loitering
+25	1	Dwell
+26	1	Lakshmanrekha crossing
+27	1	Fence Jumping
+28	1	Unattended Object
+29	1	Activity Detection
+30	1	Object removed detection
+31	1	Crowd Formation
+32	1	Queue Formation Detection
+33	1	Tailgating Detection
+34	1	Fire Detection
+35	1	Asset protection
+36	1	Zone Monitoring
+37	1	Artifact Protection
+1113	1	Licence Plate Recognition
+1124	1	FaceRecognition
+1125	1	FaceCapture
+1142	1	Missing Object
+1284	1	Object Detection
+1289	1	Abandoned Object Detection
+1291	1	Improper Parking Detection
+1293	1	Loitering Detection
+1295	1	Tripwire Detection
+
+
+2. PIDS
+Id	DeviceTypeId	Name
+1099	25	FP_Processor Fault
+1100	25	FP_COM Fault
+1101	25	FP_Transmitter Fault
+1102	25	FP_Receiver Fault
+1103	25	FP_ADC Fault
+1104	25	FP_Environmental Fault
+1105	25	FP_Sensor 1 Fault
+1106	25	FP_Sensor 2 Fault
+1107	25	FP_Optical Power Fault
+1108	25	FP_Fiber Cut
+1109	25	FP_Event
+1110	25	Communication Fail
+1111	25	Communication_Restore
+1112	25	PIDS Alert
+
+3. Radar
+Id	DeviceTypeId	Name
+0	9	Unknown
+1	9	Human
+2	9	Vehicle
+3	9	Animal
+4	9	Bike
+5	9	Group

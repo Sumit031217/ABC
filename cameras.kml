@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+    <Document>
+
+        <Placemark>
+            <name>Camera_A</name>
+            <Point>
+                <coordinates>77.404892,27.236158,0</coordinates>
+            </Point>
+        </Placemark>
+
+        <Placemark>
+            <name>Camera_B</name>
+            <Point>
+                <coordinates>77.400467,27.233578,0</coordinates>
+            </Point>
+        </Placemark>
+
+        <Placemark>
+            <name>Camera_C</name>
+            <Point>
+                <coordinates>77.392528,27.218439,0</coordinates>
+            </Point>
+        </Placemark>
+
+        <Placemark>
+            <name>Camera_D</name>
+            <Point>
+                <coordinates>77.407378,27.206767,0</coordinates>
+            </Point>
+        </Placemark>
+
+        <Placemark>
+            <name>Camera_E</name>
+            <Point>
+                <coordinates>77.437572,27.240472,0</coordinates>
+            </Point>
+        </Placemark>
+
+    </Document>
+</kml>

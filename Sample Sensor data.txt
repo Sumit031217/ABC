@@ -1,0 +1,32 @@
+data = [
+        {
+            "SensorId": "RADAR_01",
+            "SensorType": "Radar",
+            "InnerRange": 20,
+            "OuterRange": 250,
+            "Azimuth": 0,
+            "FOV": 360,
+            "AlertCount": 5,
+            "geometry": Point(72.8500, 19.1000)
+        },
+        {
+            "SensorId": "CAM_01",
+            "SensorType": "Camera",
+            "InnerRange": 5,
+            "OuterRange": 80,
+            "Azimuth": 90,
+            "FOV": 60,
+            "AlertCount": 5,
+            "geometry": Point(72.8510, 19.1005)
+        },
+        {
+            "SensorId": "PIDS_01",
+            "SensorType": "PIDS",
+            "InnerRange": 0,
+            "OuterRange": 5,
+            "Azimuth": 0,
+            "FOV": 360,
+            "AlertCount": 5,
+            "geometry": Point(72.8520, 19.1010)
+        }
+    ]

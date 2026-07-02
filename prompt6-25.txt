@@ -1,0 +1,15 @@
+in our current system, everything is working, so WITHOUT breaking any existing logic / existing features make the following changes 
+
+IN REPORTS / EXPORT 
+KML File should be computed from DATABASE (still on demand). such that even if after one month if i want to download kml file for some alerts i had generated a month ago, then also i should be able to download it 
+so basically in DB all generated alerts should be logged 
+
+ALERT GENERATOR
+Right now what is happening is that during transmission, if i click on tactical map or any other screen, alerts are still being generated and sent but if i open the Alert Generator screen again, we dont see it happening visually anymore (in live udp telemetry)
+Packets sent should be seen even if screen is switched 
+
+DEVICE CONFIGURATION 
+Error / Alert should be shown if incorrect packet format is uploaded or packet itself is missing for a device (for eg. sensor array ip json file says "PacketChoice" = "RADAR1" but RADAR1 packet is itself not uploaded 
+Even if incorrect sensor array input json file is given, it should give warning that the format is incorrect 
+
+if you have any questions then ask that, then make the relevant changes

@@ -1,0 +1,6 @@
+{
+  "SensorId": "PIDS_PERIMETER",
+  "SensorType": "PIDS",
+  "geometry": "Polygon((72.865 19.285, 72.873 19.285, 72.873 19.278, 72.865 19.278, 72.865 19.285))",
+  "AlertCount": 20
+}

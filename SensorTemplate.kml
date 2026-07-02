@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>SensorTemplate.KMZ</name>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1155"></atom:link>
+	<Folder>
+		<name>Point Features</name>
+		<description>Point Features</description>
+		<Placemark>
+			<description><![CDATA[Unknown Point Feature<BR><BR><B>SensorId</B> = RADAR_01<BR><BR><B>SensorType</B> = Radar<BR><BR><B>InnerRange</B> = 20<BR><BR><B>OuterRange</B> = 250<BR><BR><B>Azimuth</B> = 120<BR><BR><B>FOV</B> = 360<BR><BR><B>AlertCount</B> = 10]]></description>
+			<Point>
+				<coordinates>72.84999999999999,19.1,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<description><![CDATA[Unknown Point Feature<BR><BR><B>SensorId</B> = CAM_01<BR><BR><B>SensorType</B> = Camera<BR><BR><B>InnerRange</B> = 5<BR><BR><B>OuterRange</B> = 80<BR><BR><B>Azimuth</B> = 90<BR><BR><B>FOV</B> = 60<BR><BR><B>AlertCount</B> = 10]]></description>
+			<Point>
+				<coordinates>72.851,19.1005,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<description><![CDATA[Unknown Point Feature<BR><BR><B>SensorId</B> = PIDS_01<BR><BR><B>SensorType</B> = PIDS<BR><BR><B>InnerRange</B> = 0<BR><BR><B>OuterRange</B> = 5<BR><BR><B>Azimuth</B> = 60<BR><BR><B>FOV</B> = 360<BR><BR><B>AlertCount</B> = 10]]></description>
+			<Point>
+				<coordinates>72.852,19.101,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

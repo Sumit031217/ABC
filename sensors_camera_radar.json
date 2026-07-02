@@ -1,0 +1,22 @@
+[
+  {
+    "SensorId": "CAM_NORTH",
+    "SensorType": "Camera",
+    "InnerRange": 0,
+    "OuterRange": 150,
+    "Azimuth": 0,
+    "FOV": 90,
+    "AlertCount": 5,
+    "geometry": "Point(72.869, 19.285)"
+  },
+  {
+    "SensorId": "RADAR_MAIN",
+    "SensorType": "Radar",
+    "InnerRange": 50,
+    "OuterRange": 300,
+    "Azimuth": 0,
+    "FOV": 360,
+    "AlertCount": 10,
+    "geometry": "Point(72.869, 19.2815)"
+  }
+]
